@@ -1,0 +1,48 @@
+.top-peliculas {
+    background-color: white;
+    padding: 20px;
+    border-radius: 12px;
+    text-align: center;
+    border: 2px solid #F6C453;
+}
+
+.top-peliculas h1 {
+    color: #0c8341;
+    margin: 0;
+}
+
+.top-peliculas p {
+    color: #666666;
+    font-style: italic;
+    margin: 5px 0 20px;
+    font-size: 17px;
+}
+
+.accordion-item {
+    border: 1px solid #e0e0e0;
+    margin-bottom: 10px;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.accordion-button {
+    background-color: #f8f8f8;
+    color: #0c8341;
+    font-weight: bold;
+    font-size: 17px;
+}
+
+.accordion-button:not(.collapsed) {
+    background-color: #0c8341;
+    color: white;
+}
+
+.accordion-body {
+    text-align: left;
+    color: #333333;
+    background-color: white;
+}
+
+.accordion-body strong {
+    color: #dc3d2a;
+}

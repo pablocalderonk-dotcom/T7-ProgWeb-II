@@ -1,0 +1,67 @@
+.contador-fondo{
+    background: linear-gradient(135deg, #0B3D2E 0%, #14532d 50%, #7f1d1d 100%);
+    padding: 40px 20px;
+    border-radius: 20px;
+    text-align: center;
+    color: white;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+    border: 3px solid #F6C453;
+}
+
+.contador-sub{
+    font-size: 18px;
+    margin: 0;
+    opacity: 0.9;
+}
+
+.contador-titulo{
+    font-size: 55px;
+    margin: 5px 0 25px 0;
+    letter-spacing: 8px;
+    color: #F6C453;
+    text-shadow: 2px 2px 0 #7f1d1d;
+}
+
+.contador-cajas{
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.caja{
+    background: white;
+    color: #0B3D2E;
+    width: 110px;
+    padding: 20px 0;
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.caja.rojo{
+    background: #C1272D;
+    color: white;
+}
+
+.numero{
+    font-size: 45px;
+    font-weight: bold;
+    line-height: 1;
+}
+
+.texto{
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-top: 5px;
+}
+
+.contador-mensaje{
+    margin-top: 25px;
+    font-size: 16px;
+    background: rgba(255,255,255,0.15);
+    padding: 10px;
+    border-radius: 10px;
+}

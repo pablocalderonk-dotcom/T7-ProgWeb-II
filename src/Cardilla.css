@@ -1,0 +1,9 @@
+.contenedor{
+    display: flex;
+}
+.co2{
+    align-self: center;
+    img{
+        height: 200px;
+    }
+}

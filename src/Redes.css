@@ -1,0 +1,48 @@
+.redes {
+    background: linear-gradient(180deg, #0B3D2E 0%, #123C2B 100%);
+    padding: 25px 20px;
+    border-radius: 20px;
+    text-align: center;
+    border: 3px dashed #F6C453;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+    max-width: 320px;
+    margin: 0 auto;
+}
+
+.redes p{
+    margin: 0 0 18px;
+    color: #F6C453;
+    font-weight: bold;
+    font-size: 22px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    text-shadow: 2px 2px 0 #7f1d1d;
+}
+
+.botones {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.botones a{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #FFFDF9;
+    color: #14281D;
+    padding: 13px 18px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 15px;
+    letter-spacing: 1px;
+    transition: 0.2s;
+    border-left: 8px solid #C1272D;
+}
+
+.botones a:hover {
+    background-color: #C1272D;
+    color: white;
+    transform: scale(1.03);
+}

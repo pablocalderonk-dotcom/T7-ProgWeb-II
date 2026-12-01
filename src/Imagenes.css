@@ -1,0 +1,32 @@
+.fotos{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-areas: 
+        "f1 f1"
+        "f2 f3"
+        "f4 f5"
+        "f6 f6";
+    gap: 5px;
+}
+
+.f1{ grid-area: f1; }
+.f2{ grid-area: f2; }
+.f3{ grid-area: f3; }
+.f4{ grid-area: f4; }
+.f5{ grid-area: f5; }
+.f6{ grid-area: f6; }
+
+.fotos img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.f1 img, .f6 img{
+    height: 150px;
+}
+
+.f2 img, .f3 img, .f4 img, .f5 img{
+    height: 200px;
+}
